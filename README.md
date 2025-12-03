@@ -1,1 +1,1 @@
-# libraryManagement
+# library-inventory-manager-JiyaSinha
